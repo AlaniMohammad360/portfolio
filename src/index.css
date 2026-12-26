@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+/* Colors are variables, so dark mode needs no dark: classes in components.
+   "@media screen" keeps printouts light. */
+:root { --bg:#f5f7fa; --card:#fff; --ink:#152038; --muted:#526079; --line:#d5dbe6; --accent:#2b45d4; --on-accent:#fff; }
+@media screen {
+  .dark { --bg:#0f1729; --card:#17223a; --ink:#e8edf7; --muted:#a3b0c9; --line:#2c3a59; --accent:#9db0ff; --on-accent:#0f1729; color-scheme:dark; }
+}
+@theme inline {
+  --color-bg: var(--bg); --color-card: var(--card); --color-ink: var(--ink); --color-muted: var(--muted);
+  --color-line: var(--line); --color-accent: var(--accent); --color-on-accent: var(--on-accent);
+  --font-sans: "Bricolage Grotesque", system-ui, sans-serif;
+}
+body { background: var(--bg); color: var(--ink); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+dialog::backdrop { background: rgb(5 10 20 / .65); }
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: #fff; font-size: 11pt; }
+  main { padding: 0 !important; max-width: none !important; }
+  section, li { break-inside: avoid; }
+  @page { margin: 16mm; }
+}
