@@ -1,6 +1,9 @@
 // Levels: Confident (use unaided), Working (use with docs), Learning.
 export default [
-  { group: 'Front end', items: [['HTML and CSS', 'Confident'], ['JavaScript', 'Working'], ['React', 'Working'], ['TypeScript', 'Learning']] },
-  { group: 'Video editing', items: [['Premiere Pro', 'Confident'], ['DaVinci Resolve', 'Working'], ['After Effects', 'Learning']] },
-  { group: 'Tools and workflow', items: [['Git and GitHub', 'Working'], ['Figma', 'Working'], ['Cloudflare Pages', 'Learning']] },
+  { group: 'Programming & Web', items: [['JavaScript', 'Learning'], ['Java', 'Learning'], ['C++', 'Learning'], ['C#', 'Learning'], ['HTML5', 'Learning'], ['CSS3', 'Learning'], ['SCSS/SASS', 'Learning'], ['React', 'Learning'], ['ASP.NET', 'Learning']] },
+  { group: 'APIs & Data', items: [['REST APIs', 'Learning'], ['JSON', 'Learning'], ['SQL', 'Learning'], ['MySQL', 'Learning'], ['SQL Server Management Studio (SSMS)', 'Learning'], ['relational databases', 'Learning']] },
+  { group: 'Tools', items: [['Git', 'Learning'], ['GitHub', 'Learning'], ['Postman', 'Learning'], ['Microsoft Office', 'Confident'], ['Gemini/ChatGPT/Claude', 'Confident'], ['Antigravity', 'Learning']] },
+  { group: 'Methods & Delivery', items: [['Agile/Scrum', 'Learning'], ['Software Development Life Cycle (SDLC)', 'Learning'], ['CI/CD concepts', 'Learning'], ['fit-gap analysis', 'Learning'], ['user stories', 'Learning'], ['workflow documentation', 'Learning'], ['CRUD', 'Learning']] },
+  { group: 'Additional', items: [['UI/UX fundamentals', 'Learning'], ['responsive design', 'Learning'], ['GameMaker', 'Learning'], ['2D/3D game design principles', 'Learning'], ['video and photo editing', 'Confident']] },
+  { group: 'Soft Skills', items: [['Honesty', 'Confident'], ['trustworthiness', 'Confident'], ['communication', 'Confident'], ['customer service', 'Confident'], ['teamwork', 'Confident'], ['collaboration', 'Confident'], ['problem-solving', 'Confident'], ['critical thinking', 'Confident'], ['analytical thinking', 'Confident'], ['adaptability', 'Confident'], ['creativity', 'Confident'], ['reliability', 'Confident'], ['integrity', 'Confident'], ['time management', 'Confident'], ['willingness to learn', 'Confident'],] },
 ]

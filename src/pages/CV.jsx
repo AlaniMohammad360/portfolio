@@ -27,7 +27,7 @@ export default function CV() {
       </div>
       <header className="mb-6">
         <h1 className="text-4xl font-extrabold">{profile.name}</h1>
-        <p>{profile.role}, {profile.location}, {profile.email}</p>
+        <p style={{ fontSize: '0.9rem' }}>{profile.phone} | {profile.location} | {profile.email}</p>
         <p className="mt-2">{profile.summary}</p>
       </header>
       <Timeline heading="Experience" entries={experience} />
